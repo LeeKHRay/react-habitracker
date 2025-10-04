@@ -1,0 +1,43 @@
+div.dialogBox {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    border: 1px solid #ccc;
+    background: white;
+    z-index: 10;
+}
+
+div.atFront {
+    z-index: 100;
+}
+
+div.dialogBox div:global(.ui.card) {
+    width: 400px;
+    height: 550px;
+}
+
+div.dialogBox div:global(.ui.block.header.handle-drag) {
+    margin: 0;
+    border-radius: 0;
+}
+
+.dialogBox :global(.ui.block.header.handle-drag) :global(.content) {
+    font-size: 17px;
+}
+
+.dialogBox div.message:global(.ui.comments) {
+    padding-left: 5px;
+    padding-right: 5px;
+    margin-top: 5px;
+    padding: 2px;
+    height: 400px;
+    overflow-y: scroll;
+}
+
+.green {
+    color: #28A745;
+}
+
+.red {
+    color: #DC3545;
+}

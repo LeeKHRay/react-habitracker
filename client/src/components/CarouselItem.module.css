@@ -1,0 +1,19 @@
+.carouselItem {
+    position: relative;
+    text-align: center;
+}
+
+.carouselImg {
+    height: 500px;
+    opacity: 0.5;
+}
+
+.legend {
+    position: absolute;
+    left: 50%;
+    bottom: 15%;
+    transform: translate(-50%, 50%);
+    font-size: 50px;
+    font-family: 'Baloo 2', cursive;
+    color: black;
+}

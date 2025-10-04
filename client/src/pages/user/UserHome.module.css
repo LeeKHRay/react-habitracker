@@ -1,0 +1,20 @@
+img.cardImage:global(.ui.image.centered) {
+    padding: 30px 80px; 
+    background-color: #5353C6;
+}
+
+a:global(.ui.link.card) div.cardContent:global(.content) {
+    background-color: #F0F0F0;
+    padding: 0;
+}
+
+a:global(.ui.link.card) div.cardHeader:global(.center.aligned.header) {
+    background-color: white;
+    padding: 10px;
+}
+
+a:global(.ui.link.card) div.cardDescription:global(.description) {
+    line-height: 1.5;
+    text-align: justify;
+    padding: 10px;
+}

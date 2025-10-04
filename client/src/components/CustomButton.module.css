@@ -1,0 +1,34 @@
+.button {
+    border: none;
+    outline: none;
+    height: 40px;
+    width: fit-content;
+    padding: 0 40px;
+    color: #fff;
+    font-size: 14px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.button:hover {
+    cursor: pointer;
+    background: white;
+}
+
+.button-teal {
+    background: #00B5AD;
+}
+
+.button-teal:hover {
+    color: #00B5AD;
+    border: 2px solid #00B5AD;
+}
+
+.button-blue {
+    background: #668cff;
+}
+
+.button-blue:hover {
+    color: #668cff;
+    border: 2px solid #668cff;
+}

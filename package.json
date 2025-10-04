@@ -1,0 +1,17 @@
+{
+  "name": "react-habitracker",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Ray Lee",
+  "scripts": {
+    "install:client": "npm i --prefix client",
+    "install:server": "npm i --prefix server",
+    "install:all": "npm i && npm run install:client && npm run install:server",
+    "start:client": "npm run start --prefix client",
+    "start:server": "npm run start --prefix server",
+    "start": "concurrently \"npm run start:client\" \"npm run start:server\""
+  },
+  "dependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

@@ -1,0 +1,21 @@
+.form {
+    margin-left: auto;
+    margin-right: auto;
+    width: fit-content;
+    background: rgba(255, 255, 255, 0.7);
+    padding: 20px 30px;
+    border-radius: 25px;
+}
+
+#form-teal label, #form-teal a, #form-teal form > p, #header-teal {
+    color: #00B5AD;
+}
+
+#form-blue label, #form-blue a, #form-blue form > p, #form-blue div:global(.list) > div:global(.item), #header-blue {
+    color: #000099;
+}
+
+.form a {
+    font-size: medium;
+    line-height: 2em;
+}
